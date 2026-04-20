@@ -97,7 +97,7 @@ DELETE `/api/admin/deleteusers/{id}`
 1. Clone the repository
 
 
-git clone https://github.com/yourusername/food-waste-management-system.git
+git clone https://github.com/Deekshitha-Yellappagari/food-waste-management-system.git
 
 
 2. Open the project in Eclipse or IntelliJ.
@@ -116,4 +116,4 @@ Use **Postman** to test the REST APIs.
 
 ## Author
 
-Your Name
+Deekshitha Yellappagari
